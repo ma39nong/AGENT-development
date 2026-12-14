@@ -1,0 +1,23 @@
+{
+  "a": {
+    "id": "809a76203e630c8b54bfd1ce",
+    "state": "migrated_reviewed_format",
+    "revision": 2,
+    "cycle_count": 7,
+    "original_sha256": "8678f6da6f30826a14b272846df7208cfb0b7406e454e2bdd2e800bd5ad2de94",
+    "new_sha256": "09d4957273dddd4705cd3e659e98b1ed3793a7e040d1cfa97a180337214c9d15",
+    "backup": "/home/user/convert_data_job-worker/outputs/subtasks/batches/sharpa-A-1102-1104/workspace/fine-format-migrations/809a76203e630c8b54bfd1ce/20261209-before-merge-wait.json",
+    "coarse_unchanged": true,
+    "internal_cycle_cuts_unchanged": true,
+    "waiting_not_counted_as_new_fruit": true,
+    "original_review_time_preserved": true
+  },
+  "other_preexisting_annotation_files_unchanged": 1809,
+  "b": {
+    "id": "05b7c2cacb4dc0ab3baf3c11",
+    "state": "unreviewed_proposal_preserved",
+    "saved_fine_created": false
+  },
+  "old_derived_dataset_untouched": true,
+  "training_started": false
+}
